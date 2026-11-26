@@ -1,0 +1,25 @@
+D&D_3-5/charsheet_3-5.css
+  s_9bceae3e0ff37a::t_932c52ba889598 3979-4026
+D&D_3-5/charsheet_3-5.html
+  s_9bceae3e0ff37a::t_71e127e17fbc83 248-250,260,8092-8108,13561-13577
+D&D_3-5/tests/main-tabs-ui.test.js
+  s_9bceae3e0ff37a::t_56d2ebd4f864d4 4,20,40-44,92-153
+D&D_3-5/translation.json
+  s_9bceae3e0ff37a::t_1524172c5a94c7 60-64
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "4dad0fefda4c1f4216a8e146f4412f88e02ee35e",
+  "prompts": {},
+  "sessions": {
+    "s_9bceae3e0ff37a": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a0fc38-ec8c-76f1-b9aa-b9e91203f80b",
+        "model": "unknown"
+      },
+      "human_author": "rohdester <rohdester@gmail.com>"
+    }
+  }
+}
